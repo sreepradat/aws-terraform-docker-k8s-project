@@ -8,7 +8,6 @@ crash.*.log
 *.tfvars.json
 override.tf
 override.tf.json
-.terraform.lock.hcl
 
 # General
 .env
